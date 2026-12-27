@@ -8,15 +8,7 @@ Yêu cầu: PHP 8.2+, Laravel 10, 11 hoặc 12 (khuyên dùng Laravel 12: bản 
 
 ## Cài đặt
 
-Khi gói chưa lên Packagist, thêm repositories vào `composer.json` của ứng dụng:
-
-```json
-"repositories": [
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-sender-laravel"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-sender-sdk"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-]
-```
+Gói có trên [Packagist](https://packagist.org/packages/hitechcloud/sender-laravel), Laravel tự nhận (auto-discovery):
 
 ```bash
 composer require hitechcloud/sender-laravel:^0.1
